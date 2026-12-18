@@ -1,12 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1128,50:12275e,100:1b3b6f&height=220&section=header&text=ZUN&fontSize=72&fontColor=ffffff&fontAlignY=34&desc=Building%20universes%2C%20one%20commit%20at%20a%20time&descSize=16&descAlignY=54&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1128,50:12275e,100:007EEC&height=200&section=header&text=ZUN&fontSize=72&fontColor=ffffff&fontAlignY=34&desc=AI%EC%99%80%20%ED%95%A8%EA%BB%98%20%EA%B8%B0%ED%9A%8D%EB%B6%80%ED%84%B0%20%EB%B0%B0%ED%8F%AC%EA%B9%8C%EC%A7%80&descSize=16&descAlignY=56&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=4C6EF5&center=true&vCenter=true&width=520&lines=Software+Engineering+Student+%40+CBNU;AI+%C2%B7+Data+%C2%B7+Web+Development;Turning+ideas+into+running+code" alt="Typing SVG" />
+**이성준 · 충북대학교 소프트웨어학부 인공지능전공 3학년**
 
-<br/>
+일상에서 불편했던 것을 AI와 함께 기획하고, 만들고, 배포합니다.<br/>
+AI·개발 정보 계정 [**@zun_it_**](https://www.instagram.com/zun_it_/) 운영 · 팔로워 5.6K
 
-<img src="https://komarev.com/ghpvc/?username=djkdb&label=VISITORS&color=4C6EF5&style=for-the-badge" alt="visitors" />
+[![Instagram](https://img.shields.io/badge/@zun__it__-007EEC?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/zun_it_/)
+[![Tistory](https://img.shields.io/badge/Tistory-000000?style=for-the-badge&logo=tistory&logoColor=white)](https://satpuru.tistory.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%EC%84%B1%EC%A4%80-%EC%9D%B4-34024538a/)
+[![Mail](https://img.shields.io/badge/Mail-03C75A?style=for-the-badge&logo=naver&logoColor=white)](mailto:tjdwns2121@naver.com)
 
 </div>
 
@@ -14,88 +18,70 @@
 
 ## 🌌 About
 
-```yaml
-name: ZUN
-role: Software Engineering Student @ 충북대학교 소프트웨어학부 (3학년)
-interests: [AI/ML, Data Engineering, Web Development, IoT]
-currently:
-  - 🪐 Asteron — 내가 본 영화가 별이 되는 3D 우주
-  - ⚽ CLASS FC — 대학 축구 동아리 웹 플랫폼 운영
-  - 🔥 EV 주차장 화재 조기경보 AI/IoT 시스템
-goal: "10년 뒤에도 만들고 싶은 걸 만들 수 있는 개발자"
-```
-
-<div align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote" />
-</div>
+- 2026년 7월부터 **Claude Code**로 매일 만들고, 지금까지 **웹앱 40여 개**를 배포했습니다.
+- 인스타 계정 **@zun_it_** 은 소재 → 리서치 → 대본 → 카드·릴스 렌더링 → 티스토리·인스타 발행까지 제가 만든 자동화 시스템으로 운영합니다. (4개월 · 게시물 125개 · 누적 조회 약 194만 회)
+- 만드는 기준은 하나 — **보는 사람이 실제로 쓸 수 있는가.** 사실은 코드로 대조하고, 마지막 확인과 게시는 사람이 합니다.
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured
 
-<div align="center">
+| | 프로젝트 | 한 줄 | 링크 |
+|---|---|---|---|
+| 🏭 | **ZUN 릴스 공장** | 소재·근거·목소리·장면·검수·발행으로 이어지는 콘텐츠 자동화 파이프라인 (커밋 2,500+) | [소개](https://zun-reel-factory.vercel.app) |
+| 🤖 | **mawa** | GitHub·Gmail·캘린더·학교 LMS를 MCP로 잇고, AI에 보낸 것과 막은 것을 기록하는 업무 에이전트 | [데모](https://mawa-epm.pages.dev) · [repo](https://github.com/djkdb/mawa) |
+| 🪐 | **Asteron** | 본 영화가 별이 되고 장르가 은하가 되는 3D 영화 아카이브 | [사이트](https://star-movie.pages.dev) · [repo](https://github.com/djkdb/star-movie) |
+| 🎤 | **INTERVIEW//AI** | 면접관 셋이 내 답을 듣고 다시 묻는 한국식 AI 모의면접 | [사이트](https://zunterview.pages.dev) · [repo](https://github.com/djkdb/zunterview) |
+| ⛰️ | **산바람** | 산림청 산악기상 실측값으로 보는 산 위 날씨 (산림청 공공데이터 공모전) | [사이트](https://sanwi-now.vercel.app) |
+| 📖 | **여운** | 어르신의 목소리와 이야기를 AI가 「들리는 기억책」으로 엮는 서비스 | [사이트](https://yeoun-delta.vercel.app) |
+| 💊 | **VITU** | 문진 몇 개로 내 성격을 약으로 지어 주는 웹서비스 | [사이트](https://vitu.pages.dev) |
+| ✈️ | **실리콘밸리 마스터** | 충북 대학생 글로벌 기업탐방 현지에서 쓴 컴패니언 앱 (팀 3인) | [사이트](https://travle.pages.dev) · [repo](https://github.com/djkdb/travle) |
+| 🐝 | **BeeGuard** | 직접 모으고 라벨링한 데이터로 YOLOv8을 학습해 꿀벌·말벌을 탐지·추적 (머신러닝 과제) | [repo](https://github.com/djkdb/beeguard-hornet-tracker) |
+| 🧭 | **Cavero** | 공고 링크만 붙이면 마감·제출물이 정리되는 대학생 활동 관리 (모두의 창업 2차 지원) | [repo](https://github.com/djkdb/zunall) |
+| 📱 | **FirstFeed** | 정체성 찾기부터 카드뉴스·업로드 준비까지, 인스타 첫 30일을 돕는 앱 (CUVIC 바이브 코딩 대회) | [소개](https://djkdb.github.io/FirstFeed/) · [repo](https://github.com/djkdb/FirstFeed) |
+| 📝 | **PostPilot · RePub STUDIO** | 출처 그라운딩·품질 게이트를 거쳐 네이버·워드프레스·블로그스팟·티스토리에 발행 | [PostPilot](https://auto-blog-pg.pages.dev) · [RePub](https://auto-pg.pages.dev) |
+| 🏛️ | **공간온** | 공공도서관 좌석 현황을 3D로 보여주는 청년 공공 AX 프로젝트 MVP | [repo](https://github.com/djkdb/public-space-ai) |
+| 🗂️ | **zun board** | 서포터즈·대외활동 8개를 동시에 굴리려고 만든 내 업무 대시보드 | [repo](https://github.com/djkdb/zun_activity_management) |
+| 🖥️ | **ZUN OS** | 운영체제 콘셉트로 만든 전체 프로젝트 아카이브 | [사이트](https://zunpt.pages.dev) |
 
-<a href="https://github.com/djkdb/star-movie">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=djkdb&repo=star-movie&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=4C6EF5&icon_color=4C6EF5" />
-</a>
+<details>
+<summary><b>📚 학습 플랫폼</b> — 소개 릴스 최고 12.6만 회</summary>
 
-</div>
+[컴활 마스터](https://comhwal.pages.dev) · [SQLD 마스터](https://sqld.pages.dev) · [정보처리기사 마스터](https://eip-8q7.pages.dev) · [한국사 레전드 마스터](https://k-history.pages.dev) · [토익 마스터](https://zunic.pages.dev) · [시험 마스터](https://matest-ezo.pages.dev) · [ZUN AI Roadmap](https://ailab-dwi.pages.dev) · [맥북 스타터팩](https://macbook-starterpack.pages.dev) · [STUDYUP](https://github.com/djkdb/zungong) · [ZUN 스터디](https://zuntudy.pages.dev)
+</details>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<details>
+<summary><b>🎮 게임 · 인터랙티브</b></summary>
 
-### 🪐 Asteron
-> 본 영화와 드라마가 하나의 별이 되어 나만의 우주를 채우는 3D 인터랙티브 웹
+[12% — 전화부스 괴담](https://zun2o.pages.dev) · [ZUUUN 8인 파티 게임](https://github.com/djkdb/zunme) · [DEBATENIGHT](https://github.com/djkdb/zunto) · [STUDY CORP](https://github.com/djkdb/zunrpg) · [ZUN: AI 개발자 키우기](https://github.com/djkdb/zunge) · [BEAT//SHIFT](https://github.com/djkdb/zunbeat) · [THE LAST ROOM](https://github.com/djkdb/zunho) · [MARKET//30](https://github.com/djkdb/zunsic) · [말랑 뽑기방](https://github.com/djkdb/zunmal) · [HIDDEN WEB](https://capme.pages.dev) · [ASCII 불꽃놀이](https://ascii-fireworks-eta.vercel.app) · [토익 타자](https://toeic-typing-wheat.vercel.app) · [AI 코딩 유형 테스트](https://dev-type-zeta.vercel.app) · [찌멍 · 찜멍](https://github.com/djkdb/mefish) · [편의점 야간근무](https://zunran.pages.dev) · [수능 빌런 시뮬레이터](https://suneung-sim.vercel.app) · [아스키 어항](https://zun-aquarium.vercel.app) · [로봇이 아닙니다](https://one-arm-climb.vercel.app) · [LIFE RPG](https://life-rpg-zun-it.vercel.app) · [ECHO LOOP](https://github.com/djkdb/echo-loop)
+</details>
 
-- 평점에 따라 별의 밝기와 블룸이 달라짐
-- 별자리 그리기 모드로 취향 연결
-- 불꽃 · 유성우 · 소행성 충돌 · 블랙홀 이펙트
+<details>
+<summary><b>🧭 생활 · 공공</b></summary>
 
-`React Three Fiber` `Three.js` `Vite`
-
-[**→ Repository**](https://github.com/djkdb/star-movie)
-
-</td>
-<td width="50%" valign="top">
-
-### ⚽ CLASS FC
-> 대학 축구 동아리를 위한 실서비스 웹 플랫폼
-
-- 경기 일정 · 기록 · 선수 관리 시스템
-- CI/CD 자동 배포 파이프라인 구축
-- 프론트엔드 개발 및 팀 리딩
-
-`React 18` `Node.js` `MySQL` `GitHub Actions`
-
-[**→ classfc.com**](https://classfc.com)
-
-</td>
-</tr>
-</table>
+[자취대로](https://jachwi-navi.vercel.app) · [중간에서 만나유](https://osong-meet.vercel.app) · [TripMate](https://zuntra-beta.vercel.app) · [공간온 (공공 AX)](https://github.com/djkdb/public-space-ai) · [Campus OS](https://github.com/djkdb/zuncam) · [MEALGAME](https://github.com/djkdb/zunfood) · [셋리. 노래방 뽑기](https://github.com/djkdb/songbang) · [YOUJU](https://github.com/djkdb/youju) · [Margin Notes](https://margin-notes-600.pages.dev) · [BATON 인수인계 에이전트](https://baton-handover.pages.dev) · [NotiAI](https://notiai.pages.dev) · [빼빼로데이 선물 상자](https://makdae-gift.vercel.app)
+</details>
 
 ---
 
-## 📊 Stats
+## 🏅 Activities
 
-<div align="center">
+- 🏛️ **청년 공공 AX 서포터즈** (행정안전부 · 2026.09 – 2027.01)
+- 🔍 **네이버 AI 디깅클럽 1기** (100명 선발 · 2026.09 – 11)
+- 🌏 **글로벌 대한민국 AI 홍보대사** (반크 · 2026.11 – 12)
+- ✈️ **충북 대학생 글로벌 기업탐방** 실리콘밸리·LA (팀 CORE 기술 리서치 · 2026.08)
+- 🚀 **모두의 창업** 1차 신속심사 통과 (EV-SafePark, EV 주차장 화재 조기경보 AI/IoT) · 2차 Cavero 1인 지원
+- 🎓 **NestNet** 학술동아리 임원 · 바이브코딩 스터디장 (2025 –)
+- ⚽ **CLASS FC** 축구동아리 회장 (42명) · [공식 웹 플랫폼](https://classfc.com) 기획·개발
+- ✍️ 크리에이터·체험단 — 이이웍스 대학생 크리에이터 · 코드잇 10x · Teazr 마케팅 서포터즈 1기 · 왓잡 서포터즈 2기
+- 🛍️ 네이버 쇼핑커넥트 · 쿠팡파트너스 자동 발행 플랫폼 개발
+- 📜 **ADsP** 데이터분석 준전문가
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=djkdb&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=4C6EF5&icon_color=4C6EF5" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=djkdb&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=4C6EF5" />
+---
 
-<br/>
+## 🧰 How I build
 
-<img src="https://streak-stats.demolab.com?user=djkdb&theme=tokyonight&hide_border=true&background=0D1117&ring=4C6EF5&fire=4C6EF5&currStreakLabel=4C6EF5" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=djkdb&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=8" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=djkdb&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=4C6EF5&line=4C6EF5&point=FFFFFF&area=true" width="95%" />
-
-</div>
+`Claude Code` `MCP` `Vercel` `Cloudflare Pages` `Blender` `FFmpeg` `Instagram Graph API` `생성형 AI 영상·이미지`
 
 ---
 
@@ -106,25 +92,12 @@ goal: "10년 뒤에도 만들고 싶은 걸 만들 수 있는 개발자"
 <!-- 3D 잔디 — .github/workflows/3d-contrib.yml 이 매일 생성 -->
 <img src="https://raw.githubusercontent.com/djkdb/djkdb/main/profile-3d-contrib/profile-night-view.svg" width="95%" />
 
-<br/>
-
 <!-- 잔디 뱀 — .github/workflows/snake.yml 이 output 브랜치에 생성 -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/djkdb/djkdb/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/djkdb/djkdb/output/github-snake.svg" />
   <img alt="github contribution snake" src="https://raw.githubusercontent.com/djkdb/djkdb/output/github-snake-dark.svg" width="95%" />
 </picture>
-
-</div>
-
----
-
-## 🧩 Algorithm
-
-<div align="center">
-
-<!-- ⚠️ YOUR_BOJ_ID 를 백준 아이디로 바꾸세요 -->
-[![solved.ac](http://mazassumnida.wtf/api/v2/generate_badge?boj=tjdwns2121)](https://solved.ac/tjdwns2121)
 
 </div>
 
@@ -140,41 +113,4 @@ goal: "10년 뒤에도 만들고 싶은 걸 만들 수 있는 개발자"
 
 </div>
 
----
-
-## ⏱ Coding Activity
-
-<!--START_SECTION:waka-->
-<!-- 여기는 .github/workflows/waka.yml 이 자동으로 채웁니다 -->
-<!--END_SECTION:waka-->
-
----
-
-
-## 🏅 Certifications & Activities
-
-- 📜 **ADsP** (데이터분석 준전문가)
-- 🏢 **모두의 창업** 신속심사 통과 (EV 화재 조기경보 시스템)
-- ⚽ **CLASS 축구동아리 회장**
-- 🌐 **CLASS FC Official Website** 프로젝트 기획 및 개발
-- 🤖 AI 기반 **블로그 자동화 시스템** 개발
-- 🛍️ **네이버 쇼핑커넥트 · 쿠팡파트너스 자동 발행 플랫폼** 개발
-- 🚗 **EV-SafePark** (전기차 화재 조기경보 시스템) 프로젝트 개발
-- 
----
-
-<div align="center">
-
-### 📫 Contact
-
-[![Tistory](https://img.shields.io/badge/Tistory-000000?style=for-the-badge&logo=tistory&logoColor=white)](https://satpuru.tistory.com)
-[![Naver](https://img.shields.io/badge/Naver-03C75A?style=for-the-badge&logo=naver&logoColor=white)](mailto:tjdwns2121@naver.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/성준-이-34024538a)
-
-<br/> 
-
-<img src="https://count.getloli.com/get/@djkdb?theme=minecraft&pixelated=1" alt="counter" /> 
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b3b6f,50:12275e,100:0a1128&height=120&section=footer" width="100%" /> 
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:007EEC,50:12275e,100:0a1128&height=100&section=footer" width="100%" />
