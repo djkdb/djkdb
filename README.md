@@ -59,7 +59,7 @@ AI·개발 정보 계정 [**@zun_it_**](https://www.instagram.com/zun_it_/) 운�
 <details>
 <summary><b>🧭 생활 · 공공</b></summary>
 
-[자취대로](https://jachwi-navi.vercel.app) · [중간에서 만나유](https://osong-meet.vercel.app) · [TripMate](https://zuntra-beta.vercel.app) · [공간온 (공공 AX)](https://github.com/djkdb/public-space-ai) · [Campus OS](https://github.com/djkdb/zuncam) · [MEALGAME](https://github.com/djkdb/zunfood) · [셋리. 노래방 뽑기](https://github.com/djkdb/songbang) · [YOUJU](https://github.com/djkdb/youju) · [Margin Notes](https://margin-notes-600.pages.dev) · [BATON 인수인계 에이전트](https://baton-handover.pages.dev) · [NotiAI](https://notiai.pages.dev) · [빼빼로데이 선물 상자](https://makdae-gift.vercel.app)
+[자취대로](https://jachwi-navi.vercel.app) · [중간에서 만나유](https://osong-meet.vercel.app) · [TripMate](https://zuntra-beta.vercel.app) · [공간온 (공공 AX)](https://github.com/djkdb/public-space-ai) · [Campus OS](https://github.com/djkdb/zuncam) · [MEALGAME](https://github.com/djkdb/zunfood) · [셋리. 노래방 뽑기](https://github.com/djkdb/songbang) · [YOUJU](https://github.com/djkdb/youju) · [BATON 인수인계 에이전트](https://baton-handover.pages.dev) · [빼빼로데이 선물 상자](https://makdae-gift.vercel.app)
 </details>
 
 ---
